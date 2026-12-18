@@ -6,7 +6,7 @@
 **Данная лабораторная работа знакомит с виртуализацией операционных систем (на примере ОС Debian) и настройкой виртуального HTTP сервера (LAMP).**
 
 1. В консоли создал в папке containers02 образ диска для виртуальной машины размером 8 ГБ, формата qcow2, используя утилиту qemu-img:
-![Avatar](../images/02_02.png)
+![Avatar](./images/02_02.png)
 
 2. Установил ОС Debian на виртуальную машину. Для этого выполнил команду:
 ```bash
@@ -20,30 +20,30 @@ qemu-system-x86_64 -hda debian.qcow2 -cdrom dvd/debian.iso -boot d -m 2G
 - Пароль пользователя: password;
 
 4. Перезагрузил виртуальную машину. Для повторного запуска виртуальной машины выполнил команду:
-![Avatar](../images/02_01.png)
+![Avatar](./images/02_01.png)
 
 5. Переключился на суперпользователя и выполнил команды:
-![Avatar](../images/02_03.png)
+![Avatar](./images/02_03.png)
 
 *Какое назначение установленных пакетов?*
 > *Эти команды устанавливают классический LAMP-стек (Linux + Apache + MariaDB/MySQL + PHP) для веб-сервера на Debian/Ubuntu.*
 
 6. Скачал phpMyAdmin и CMS WordPress:
-![Avatar](../images/02_04.png)
+![Avatar](./images/02_04.png)
 
 7. Создал через командную строку для CMS базу данных wordpress_db и пользователя базы данных с моим именем.
-![Avatar](../images/02_05.png)
+![Avatar](./images/02_05.png)
 
 8. Создал файлы 01-phpmyadmin.conf и 02-wordpress.conf:
-![Avatar](../images/02_06.png)
+![Avatar](./images/02_06.png)
 
 9. Добавил в файл /etc/hosts строки
 >127.0.0.1 phpmyadmin.localhost
 >127.0.0.1 wordpress.localhost
 
 10. В браузере проверил доступность сайтов http://wordpress.localhost:1080 и http://phpmyadmin.localhost:1080.
-![Avatar](../images/02_07.png)
-![Avatar](../images/02_08.png)
+![Avatar](./images/02_07.png)
+![Avatar](./images/02_08.png)
 
 >uname -a выводит одной строкой сведения о системе и ядре Linux.
 *Как перезагрузить Apache Web Server?*
@@ -80,7 +80,7 @@ qemu-system-x86_64 -hda debian.qcow2 -cdrom dvd/debian.iso -boot d -m 2G
 
 6. Сколько места занимает установленная вами ОС (виртуальный диск) на хостовой машине?
 >7.05 GB
-![Alert](../images/02_09.png)
+![Alert](./images/02_09.png)
 
 7. Какие есть рекомендации по разбиению диска для серверов? Почему рекомендуется так разбивать диск?
 >Типичная схема:
