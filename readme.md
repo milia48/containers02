@@ -41,9 +41,12 @@ qemu-system-x86_64 -hda debian.qcow2 -cdrom dvd/debian.iso -boot d -m 2G
 >127.0.0.1 phpmyadmin.localhost
 >127.0.0.1 wordpress.localhost
 
-10. В браузере проверил доступность сайтов http://wordpress.localhost:1080 и http://phpmyadmin.localhost:1080.
-![Avatar](./images/02_07.png)
-![Avatar](./images/02_08.png)
+10. Перезагрузил Apache Web Server
+![Restart](./images/02_10.png)
+
+11. В браузере проверил доступность сайтов http://wordpress.localhost:1080 и http://phpmyadmin.localhost:1080.
+![phpMyAdmin](./images/02_07.png)
+![wordpress](./images/02_08.png)
 
 >uname -a выводит одной строкой сведения о системе и ядре Linux.
 *Как перезагрузить Apache Web Server?*
